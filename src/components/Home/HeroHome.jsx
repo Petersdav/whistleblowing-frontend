@@ -76,7 +76,7 @@ const Hero = () => {
   return (
     <Box sx={{ my: 4, backgroundColor: "#f5f5f5", p: 4 }}>
       <Typography variant="h5" align="center" sx={{ fontWeight: "bold", mb: 1 }}>
-        Lagos Public Accountability Scorecard
+        OGUN Public Accountability Scorecard
       </Typography>
 
       <Typography
